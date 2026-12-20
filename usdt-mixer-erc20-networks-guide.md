@@ -10,8 +10,8 @@ A network mismatch is not a privacy setting. It is one of the most expensive mis
 
 ERC-20 is the token standard Tether uses on Ethereum. When your exchange withdrawal screen says ERC-20, it means the USDT contract on Ethereum. That route has three requirements that trip people up:
 
-- **Gas in ETH.** Sending ERC-20 USDT from your own wallet needs ETH in the same wallet to pay the transaction fee. Receiving USDT does not.
-- **The right contract.** On Ethereum the token is Tether USD (USDT). A lookalike token with a similar ticker is a different asset, and funds sent to it may be unrecoverable.
+- **Gas in ETH.** Sending ERC-20 USDT from your own wallet needs ETH in the same wallet to [pay the transaction fee](https://ethereum.org/en/developers/docs/gas/). Receiving USDT does not.
+- **The right contract.** On Ethereum the token is [Tether USD (USDT)](https://etherscan.io/token/0xdAC17F958D2ee523a2206206994597C13D831ec7). A lookalike token with a similar ticker is a different asset, and funds sent to it may be unrecoverable.
 - **An Ethereum address.** It starts with `0x` and is 42 characters long. The same `0x` format is used on other EVM chains, which is exactly why "same-looking address" does not mean "same network".
 
 If the exchange sends ERC-20 USDT to an address on another network, or you paste a Tron address into an Ethereum withdrawal, the funds can land where you cannot spend them. Check the network label on both sides before you confirm.
@@ -115,3 +115,5 @@ The wrong token, network, address or amount can make funds unrecoverable. Check 
 ---
 
 *USDT Mixer is a live service; the network list and fees in this guide match its public pages. Trust the current order form and the created order when they differ from any article, including this one.*
+
+*Maintained by the usdtmixer.app team · Last reviewed: 2026-12-20*

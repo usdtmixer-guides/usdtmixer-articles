@@ -21,7 +21,7 @@ That last row matters. Some things about a mixer cannot be verified from outside
 
 ## What a signed Letter of Guarantee proves
 
-Each order carries a Letter of Guarantee signed with Ed25519. The signed payload is the order's core facts joined in a fixed order:
+Each order carries a Letter of Guarantee signed with [Ed25519](https://www.rfc-editor.org/rfc/rfc8032). The signed payload is the order's core facts joined in a fixed order:
 
 `orderId|depositAddress|depositNetwork|payoutNetwork|amount|mode|issuedAt|termsHash`
 
@@ -63,7 +63,7 @@ A signature covers an order. It does not cover the infrastructure around it. The
 
 | Check | Published value | What it tells you |
 |---|---|---|
-| DNSSEC | DS `2371 13 2` | DNS answers are signed; resolvers can validate them |
+| DNSSEC | DS `2371 13 2` | DNS answers are signed; resolvers can validate them under [RFC 4035](https://www.rfc-editor.org/rfc/rfc4035) |
 | CAA | letsencrypt.org, pki.goog, ssl.com, digicert.com, comodoca.com | Only listed CAs may issue certificates for the domain |
 | SPF | `v=spf1 include:spf.migadu.com -all` | Only the listed mail host may send mail; everything else fails |
 | DKIM | key1 and key2 CNAME records | Outgoing mail is signed |
@@ -154,3 +154,5 @@ No. It proves the domain's DNS answers are signed and consistent with the publis
 ---
 
 *USDT Mixer is a live service; the values in this guide match its public pages. Trust the current verification page, DNS records and API responses when they differ from any article, including this one.*
+
+*Maintained by the usdtmixer.app team · Last reviewed: 2026-12-20*

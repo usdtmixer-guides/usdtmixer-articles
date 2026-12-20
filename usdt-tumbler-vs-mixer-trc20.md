@@ -20,7 +20,7 @@ None of the three names changes the mechanism. A service that only renames itsel
 
 ## What tumbler means on TRC-20
 
-Tether (USDT) on Tron, the TRC-20 token, is supported for deposits and payouts. "Tumbler TRC-20" simply means mixing an asset that lives on Tron.
+Tether (USDT) on Tron, the [TRC-20 token](https://tether.to/en/supported-protocols/), is supported for deposits and payouts. "Tumbler TRC-20" simply means mixing an asset that lives on Tron.
 
 On Tron, [how USDT mixing works](https://usdtmixer.app/how-it-works) looks like this:
 
@@ -38,7 +38,7 @@ If your deposit and payout are both Tron, that is a same-network route, and it u
 
 Tron is the network where the payout side is cheapest. The network fee is $3 when the payout network is Tron and $5 on every other payout network: a fixed difference that shows up on every order, whatever the amount.
 
-A TRC-20 transfer also needs TRX or energy to cover the network cost. If you send from an exchange, the exchange handles that for you. If you send from your own Tron wallet, keep enough TRX for the transfer.
+A TRC-20 transfer also needs [TRX or energy](https://developers.tron.network/docs/resource-model) to cover the network cost. If you send from an exchange, the exchange handles that for you. If you send from your own Tron wallet, keep enough TRX for the transfer.
 
 Two consequences follow:
 
@@ -95,3 +95,5 @@ No. It breaks the direct link between deposit and payout. The public ledger, the
 ---
 
 *USDT Mixer is a live service; the numbers in this guide match its public pages. Trust the current order form and the created order when they differ from any article, including this one.*
+
+*Maintained by the usdtmixer.app team · Last reviewed: 2026-12-20*

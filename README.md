@@ -33,7 +33,7 @@ Express is the fast lane: a single payout, about 3 minutes on average for comple
 
 ## Networks: 12 supported chains, 11 in Express
 
-USDT lives on many chains. A chain is not cosmetic: the network determines the fee, the wallet format and the address you must use. Send USDT on the wrong network and the funds can be unrecoverable.
+USDT lives on many chains; Tether publishes the [supported protocols](https://tether.to/en/supported-protocols/). A chain is not cosmetic: the network determines the fee, the wallet format and the address you must use. Send USDT on the wrong network and the funds can be unrecoverable.
 
 The supported networks are Tron (TRC-20), Ethereum (ERC-20), BNB Smart Chain (BEP-20), Polygon, Arbitrum, Avalanche C-Chain, Optimism, Celo, Solana, TON, Aptos and Asset Hub. Eleven of the 12 work in Express; Asset Hub is the exception and appears only in Low, Medium and Extra. Express always crosses networks: a deposit on Tron and a payout on Ethereum, for example. A same-network order on a single chain has to use Low, Medium or Extra.
 
@@ -70,7 +70,7 @@ Two boundaries matter. An estimate in the form is indicative; the created order 
 
 Words are cheap, so the service publishes things you can check.
 
-Every order carries an Ed25519-signed Letter of Guarantee bound to its deposit address, route, amount and mode. You can check it on the verification page, or load the public sample at `/.well-known/guarantee-sample.json` and verify it against the published key K249-d473 at `/.well-known/guarantee-key.json` without creating an order. The check runs locally in your browser.
+Every order carries an [Ed25519](https://www.rfc-editor.org/rfc/rfc8032)-signed Letter of Guarantee bound to its deposit address, route, amount and mode. You can check it on the verification page, or load the public sample at `/.well-known/guarantee-sample.json` and verify it against the published key K249-d473 at `/.well-known/guarantee-key.json` without creating an order. The check runs locally in your browser.
 
 To [verify a guarantee](https://usdtmixer.app/verify) properly, know what the signature proves and what it does not. It proves the service issued that deposit address, route, amount and mode for that order, and that any change to a signed field breaks the signature. It does not prove reserves, solvency, an audit or a refund beyond the published terms.
 
@@ -125,3 +125,5 @@ The rest of the guides in this repository go deeper on [fees, modes and timing](
 ---
 
 *USDT Mixer is a live service; numbers in this guide match its public pages. Trust the current order form and the created order when they differ from any article, including this one.*
+
+*Maintained by the usdtmixer.app team · Last reviewed: 2026-12-20*

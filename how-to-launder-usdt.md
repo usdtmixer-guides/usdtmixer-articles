@@ -6,7 +6,7 @@ USDT travels in public. Every transfer leaves a permanent record on-chain, and t
 
 ## Dirty money, clean chain
 
-There is no such thing as marked USDT. A token is a token; AML tools do not inspect individual coins. They score addresses and paths: where the money came from, where it went, which services it touched. That is why "dirty" is a description of the trail, not of the coin.
+There is no such thing as marked USDT. A token is a token; [AML tools](https://www.chainalysis.com/blog/crypto-mixers/) do not inspect individual coins. They score addresses and paths: where the money came from, where it went, which services it touched. That is why "dirty" is a description of the trail, not of the coin.
 
 USDT on Tron is everywhere in scam and laundering flows: the chain is cheap and busy, and a Tron deposit address from the wrong wallet can be a red flag all by itself. The chain is pseudonymous, not anonymous: amounts, times and addresses are public forever.
 
@@ -82,7 +82,7 @@ What does not wash off:
 - **The public record.** The chain remembers your dirty wallet and its history before the deposit.
 - **Exchange records.** Your old exchange knows what it sent you; a new one will apply its own rules.
 - **Timing and amount correlation.** Split payouts and a random window make it harder; they do not make it impossible.
-- **Tether's own switch.** Tether can freeze or blacklist addresses under its own terms. A mixer does not override the issuer.
+- **Tether's own switch.** Tether can freeze or blacklist addresses [under its own terms](https://tether.to/en/legal/). A mixer does not override the issuer.
 - **Laws.** Rules on mixing differ by jurisdiction.
 
 The full post-payout hygiene list lives on the [risks and safety](https://usdtmixer.app/risks-and-safety) page.
@@ -130,3 +130,5 @@ Laws differ by jurisdiction and this is not legal advice. A mixer changes the on
 ---
 
 *Not legal advice; laws differ — and we still don't ask where it came from.*
+
+*Maintained by the usdtmixer.app team · Last reviewed: 2026-12-20*

@@ -14,6 +14,8 @@ Standard-mode orders can carry up to three fee lines:
 
 Total fees are the privacy fee plus the network fee plus the cross-chain fee when it applies. What you receive is the amount minus that total. Same-network orders skip the cross-chain fee; cross-chain orders pay all three.
 
+For context on the chains themselves: a Tron transfer draws on [bandwidth and energy](https://developers.tron.network/docs/resource-model), while an Ethereum transfer pays [gas in ETH](https://ethereum.org/en/developers/docs/gas/).
+
 ## Published fees and limits
 
 | Mode | Privacy fee | Amount range | Planned payouts | Typical window |
@@ -113,3 +115,5 @@ No. Estimates in the form are indicative; the created order records the financia
 ---
 
 *USDT Mixer is a live service; the numbers in this guide match its public pages. Trust the current order form and the created order when they differ from any article, including this one.*
+
+*Maintained by the usdtmixer.app team · Last reviewed: 2026-12-20*

@@ -23,7 +23,7 @@ A fresh payout address is useful hygiene, but on its own it does not make a tran
 
 **1. Network, token, address or amount mistakes.** Sending the wrong token, wrong network, wrong address or wrong amount can make funds unrecoverable. A format check is not proof of ownership, support or refund.
 
-**2. Public chain visibility.** Blockchains are public and permanent. Anyone can read the amount and timing of a transfer, and the public history of the wallet you sent from stays visible after the mix.
+**2. Public chain visibility.** Blockchains are [public and permanent](https://www.chainalysis.com/blog/crypto-mixers/). Anyone can read the amount and timing of a transfer, and the public history of the wallet you sent from stays visible after the mix.
 
 **3. Timing estimates.** The published windows (about 10–30 minutes in Low, 1–3 hours in Medium, 6–24 hours in Extra) are estimates, and the exact payout moment in standard modes is not fixed in advance. If a status refresh looks slow, check the order with your order ID instead of making a second deposit.
 
@@ -114,7 +114,7 @@ USDT Mixer is a fully automated service: no tickets, no managers, no support sta
 
 **Can Tether freeze my USDT?**
 
-Tether can freeze or blacklist addresses under its own terms. A mixer does not override the issuer.
+Tether can freeze or blacklist addresses [under its own terms](https://tether.to/en/legal/). A mixer does not override the issuer.
 
 **What should I never share with a mixer?**
 
@@ -123,3 +123,5 @@ No legitimate order requires your seed phrase, private key, exchange credentials
 ---
 
 *USDT Mixer is a live service; the numbers in this guide match its public pages. Trust the current order form and the created order when they differ from any article, including this one.*
+
+*Maintained by the usdtmixer.app team · Last reviewed: 2026-12-20*
