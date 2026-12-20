@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">Dirty USDT enters a Medium or Extra mix with a delay and split payouts and leaves as clean USDT at a fresh wallet</title>
+  <desc id="desc">A dirty wallet sends USDT through a Medium or Extra mix with split payouts over a long window and lands at a clean wallet with no history. Express is shown as a single fast payout for pocket money only.</desc>
+  <defs>
+    <style>
+      .t { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; }
+      .tag { font-size: 13px; font-weight: 700; letter-spacing: 2px; fill: #c4b5fd; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="560" fill="#020617"/>
+  <rect x="1" y="1" width="1198" height="558" rx="22" fill="none" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="2"/>
+
+  <text class="t tag" x="48" y="52">THE DIRTY-TO-CLEAN CYCLE</text>
+  <text class="t" x="48" y="104" font-size="44" font-weight="800" fill="#f8fafc">Dirty in. Clean out.</text>
+  <text class="t" x="48" y="138" font-size="18" fill="#cbd5e1">No story. No passport. No source-of-funds field.</text>
+
+  <!-- Dirty wallet -->
+  <rect x="40" y="168" width="252" height="250" rx="18" fill="#0b1226" stroke="#cbd5e1" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="78" cy="206" r="3" fill="#64748b"/>
+  <circle cx="110" cy="192" r="2" fill="#64748b"/>
+  <circle cx="246" cy="200" r="3" fill="#64748b"/>
+  <circle cx="262" cy="236" r="2" fill="#64748b"/>
+  <circle cx="58" cy="252" r="2" fill="#64748b"/>
+  <circle cx="232" cy="392" r="3" fill="#64748b"/>
+  <circle cx="70" cy="388" r="2" fill="#64748b"/>
+  <text class="t" x="64" y="262" font-size="36" font-weight="800" fill="#cbd5e1">DIRTY</text>
+  <text class="t" x="64" y="286" font-size="16" font-weight="700" fill="#cbd5e1">WALLET</text>
+  <text class="t" x="64" y="330" font-size="15" fill="#cbd5e1">hacked · stolen · skimmed</text>
+  <text class="t" x="64" y="352" font-size="15" fill="#cbd5e1">shady OTC money</text>
+  <text class="t" x="64" y="374" font-size="15" fill="#cbd5e1">history you won't explain</text>
+
+  <!-- Arrow in -->
+  <line x1="300" y1="293" x2="352" y2="293" stroke="#a78bfa" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text class="t" x="326" y="278" font-size="13" font-weight="700" fill="#d8b4fe" text-anchor="middle">IN</text>
+
+  <!-- Medium -->
+  <rect x="368" y="168" width="348" height="118" rx="16" fill="#0b1226" stroke="#7dd3fc" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="368" y="168" width="6" height="118" rx="3" fill="#7dd3fc"/>
+  <text class="t" x="394" y="214" font-size="28" font-weight="800" fill="#7dd3fc">MEDIUM</text>
+  <text class="t" x="394" y="242" font-size="16" fill="#f8fafc">0.35% · 1–4 planned payouts · ~1–3 h</text>
+  <text class="t" x="394" y="266" font-size="14" fill="#cbd5e1">payout moment not fixed in advance</text>
+
+  <!-- Extra -->
+  <rect x="368" y="300" width="348" height="118" rx="16" fill="#0b1226" stroke="#fcd34d" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="368" y="300" width="6" height="118" rx="3" fill="#fcd34d"/>
+  <text class="t" x="394" y="346" font-size="28" font-weight="800" fill="#fcd34d">EXTRA</text>
+  <text class="t" x="394" y="374" font-size="16" fill="#f8fafc">0.85% · 3–6 planned payouts · ~6–24 h</text>
+  <text class="t" x="394" y="398" font-size="14" fill="#cbd5e1">longest standard window · deepest split</text>
+
+  <!-- Arrow out -->
+  <line x1="728" y1="293" x2="780" y2="293" stroke="#a78bfa" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text class="t" x="754" y="278" font-size="13" font-weight="700" fill="#d8b4fe" text-anchor="middle">OUT</text>
+
+  <!-- Clean wallet -->
+  <rect x="808" y="168" width="352" height="250" rx="18" fill="#0b1226" stroke="#6ee7b7" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text class="t" x="834" y="262" font-size="36" font-weight="800" fill="#6ee7b7">CLEAN</text>
+  <text class="t" x="834" y="286" font-size="16" font-weight="700" fill="#f8fafc">FRESH WALLET</text>
+  <text class="t" x="834" y="330" font-size="15" fill="#cbd5e1">no history · you hold the keys</text>
+  <text class="t" x="834" y="352" font-size="15" fill="#cbd5e1">not an exchange deposit address</text>
+  <text class="t" x="834" y="374" font-size="15" fill="#cbd5e1">payouts come from the service's</text>
+  <text class="t" x="834" y="396" font-size="15" fill="#cbd5e1">own clean reserves</text>
+
+  <!-- Express chip -->
+  <rect x="368" y="430" width="792" height="42" rx="21" fill="#c084fc" fill-opacity="0.1" stroke="#c084fc" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text class="t" x="392" y="456" font-size="14" fill="#f8fafc"><tspan font-weight="700" fill="#c084fc">Express?</tspan> Cross-chain, one payout, ~3 min avg — pocket money only. Serious money: Medium or Extra.</text>
+
+  <text class="t" x="48" y="516" font-size="20" font-weight="700" fill="#f8fafc">It breaks the direct trail between your dirty wallet and your clean one.</text>
+  <text class="t" x="48" y="542" font-size="20" font-weight="700" fill="#f8fafc">It won't un-hack the hack, and it won't wipe your history before the deposit.</text>
+</svg>

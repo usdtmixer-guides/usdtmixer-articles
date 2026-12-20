@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-labelledby="title desc">
+  <title id="title">USDT Mixer modes compared: Express, Low, Medium and Extra with privacy fees, amount ranges, planned payouts and typical payout windows</title>
+  <desc id="desc">Four rows. Express: dynamic quote, 20 to 5,000 USDT, one cross-chain payout, about 3 minutes average. Low: 0.1 percent, 150 to 10,000 USDT, one delayed payout, about 10 to 30 minutes. Medium: 0.35 percent, 250 to 50,000 USDT, 1 to 4 planned payouts, about 1 to 3 hours. Extra: 0.85 percent, 500 USDT and above, 3 to 6 planned payouts, about 6 to 24 hours.</desc>
+  <defs>
+    <style>
+      .t { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; }
+      .head { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; fill: #cbd5e1; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="680" fill="#020617"/>
+  <rect x="1" y="1" width="1198" height="678" rx="22" fill="none" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="2"/>
+
+  <text class="t" x="56" y="62" font-size="30" font-weight="700" fill="#f8fafc">Four modes: fee, range, payouts, window</text>
+  <text class="t" x="56" y="92" font-size="17" fill="#cbd5e1">Standard modes split the payout. The exact payout moment is not fixed in advance.</text>
+
+  <text class="t head" x="68" y="138">MODE</text>
+  <text class="t head" x="248" y="138">PRIVACY FEE</text>
+  <text class="t head" x="400" y="138">AMOUNT RANGE</text>
+  <text class="t head" x="612" y="138">PAYOUTS</text>
+  <text class="t head" x="884" y="138">TYPICAL WINDOW</text>
+
+  <!-- Express -->
+  <rect x="40" y="152" width="1120" height="108" rx="16" fill="#0b1226" stroke="#c084fc" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="40" y="152" width="6" height="108" rx="3" fill="#c084fc"/>
+  <text class="t" x="68" y="196" font-size="24" font-weight="700" fill="#c084fc">Express</text>
+  <text class="t" x="68" y="222" font-size="14" fill="#cbd5e1">cross-chain only</text>
+  <text class="t" x="248" y="206" font-size="19" font-weight="600" fill="#f8fafc">Dynamic quote</text>
+  <text class="t" x="248" y="230" font-size="13" fill="#cbd5e1">from the current quote</text>
+  <text class="t" x="400" y="212" font-size="17" fill="#f8fafc">20 – 5,000 USDT</text>
+  <text class="t" x="612" y="200" font-size="17" fill="#f8fafc">1 payout</text>
+  <rect x="612" y="214" width="16" height="16" rx="4" fill="#c084fc"/>
+  <text class="t" x="638" y="227" font-size="13" fill="#cbd5e1">single speed-focused payout</text>
+  <text class="t" x="884" y="200" font-size="19" font-weight="600" fill="#f8fafc">~3 min avg*</text>
+  <text class="t" x="884" y="228" font-size="13" fill="#cbd5e1">for completed orders</text>
+
+  <!-- Low -->
+  <rect x="40" y="272" width="1120" height="108" rx="16" fill="#0b1226" stroke="#6ee7b7" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="40" y="272" width="6" height="108" rx="3" fill="#6ee7b7"/>
+  <text class="t" x="68" y="316" font-size="24" font-weight="700" fill="#6ee7b7">Low</text>
+  <text class="t" x="68" y="342" font-size="14" fill="#cbd5e1">same or cross-chain</text>
+  <text class="t" x="248" y="336" font-size="24" font-weight="700" fill="#f8fafc">0.1%</text>
+  <text class="t" x="400" y="332" font-size="17" fill="#f8fafc">150 – 10,000 USDT</text>
+  <text class="t" x="612" y="320" font-size="17" fill="#f8fafc">1 delayed payout</text>
+  <rect x="612" y="334" width="16" height="16" rx="4" fill="#6ee7b7"/>
+  <text class="t" x="884" y="320" font-size="19" font-weight="600" fill="#f8fafc">~10–30 min</text>
+  <text class="t" x="884" y="348" font-size="13" fill="#cbd5e1">one payout after the delay</text>
+
+  <!-- Medium -->
+  <rect x="40" y="392" width="1120" height="108" rx="16" fill="#0b1226" stroke="#7dd3fc" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="40" y="392" width="6" height="108" rx="3" fill="#7dd3fc"/>
+  <text class="t" x="68" y="436" font-size="24" font-weight="700" fill="#7dd3fc">Medium</text>
+  <text class="t" x="68" y="462" font-size="14" fill="#cbd5e1">same or cross-chain</text>
+  <text class="t" x="248" y="456" font-size="24" font-weight="700" fill="#f8fafc">0.35%</text>
+  <text class="t" x="400" y="452" font-size="17" fill="#f8fafc">250 – 50,000 USDT</text>
+  <text class="t" x="612" y="440" font-size="17" fill="#f8fafc">1–4 planned payouts</text>
+  <rect x="612" y="454" width="16" height="16" rx="4" fill="#7dd3fc"/>
+  <rect x="634" y="454" width="16" height="16" rx="4" fill="#7dd3fc" fill-opacity="0.65"/>
+  <rect x="656" y="454" width="16" height="16" rx="4" fill="#7dd3fc" fill-opacity="0.4"/>
+  <rect x="678" y="454" width="16" height="16" rx="4" fill="#7dd3fc" fill-opacity="0.25"/>
+  <text class="t" x="706" y="467" font-size="13" fill="#cbd5e1">depending on the amount</text>
+  <text class="t" x="884" y="440" font-size="19" font-weight="600" fill="#f8fafc">~1–3 h</text>
+  <text class="t" x="884" y="468" font-size="13" fill="#cbd5e1">balanced privacy and cost</text>
+
+  <!-- Extra -->
+  <rect x="40" y="512" width="1120" height="108" rx="16" fill="#0b1226" stroke="#fcd34d" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="40" y="512" width="6" height="108" rx="3" fill="#fcd34d"/>
+  <text class="t" x="68" y="556" font-size="24" font-weight="700" fill="#fcd34d">Extra</text>
+  <text class="t" x="68" y="582" font-size="14" fill="#cbd5e1">same or cross-chain</text>
+  <text class="t" x="248" y="576" font-size="24" font-weight="700" fill="#f8fafc">0.85%</text>
+  <text class="t" x="400" y="572" font-size="17" fill="#f8fafc">500 USDT and above</text>
+  <text class="t" x="612" y="560" font-size="17" fill="#f8fafc">3–6 planned payouts</text>
+  <rect x="612" y="574" width="16" height="16" rx="4" fill="#fcd34d"/>
+  <rect x="634" y="574" width="16" height="16" rx="4" fill="#fcd34d" fill-opacity="0.75"/>
+  <rect x="656" y="574" width="16" height="16" rx="4" fill="#fcd34d" fill-opacity="0.6"/>
+  <rect x="678" y="574" width="16" height="16" rx="4" fill="#fcd34d" fill-opacity="0.45"/>
+  <rect x="700" y="574" width="16" height="16" rx="4" fill="#fcd34d" fill-opacity="0.3"/>
+  <rect x="722" y="574" width="16" height="16" rx="4" fill="#fcd34d" fill-opacity="0.18"/>
+  <text class="t" x="884" y="560" font-size="19" font-weight="600" fill="#f8fafc">~6–24 h</text>
+  <text class="t" x="884" y="588" font-size="13" fill="#cbd5e1">longest standard window</text>
+
+  <text class="t" x="40" y="650" font-size="14" fill="#cbd5e1">* Express average for completed orders, according to the service's statistics. Network fee: $3 on a Tron payout, $5 on any other. Cross-chain fee: 0.35%.</text>
+</svg>

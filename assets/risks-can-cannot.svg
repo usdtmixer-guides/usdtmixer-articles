@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="title desc">
+  <title id="title">What a USDT mixer changes and what stays true: broken direct link, delay and split payouts, cross-chain hop and private order ID against a public ledger, deposit history, counterparty rules and issuer freezes</title>
+  <desc id="desc">Two panels compare what a mixer changes (the direct link, timing, network route and order lookup) with what stays true (the public ledger, the deposit wallet history, exchange rules, Tether freezes and your own transfer mistakes), followed by a six-point pre-send checklist.</desc>
+  <defs>
+    <style>
+      .t { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; }
+      .tag { font-size: 13px; font-weight: 700; letter-spacing: 2px; fill: #c4b5fd; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="620" fill="#020617"/>
+  <rect x="1" y="1" width="1198" height="618" rx="22" fill="none" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="2"/>
+
+  <text class="t tag" x="48" y="46">RISKS AND SAFETY</text>
+  <text class="t" x="48" y="92" font-size="38" font-weight="800" fill="#f8fafc">A mixer changes the link. Not the world around it.</text>
+  <text class="t" x="48" y="124" font-size="17" fill="#cbd5e1">Read the two columns together: the first is what you buy, the second is what you still have to manage.</text>
+
+  <!-- Left panel: changes -->
+  <rect x="40" y="150" width="546" height="368" rx="18" fill="#0b1226" stroke="#6ee7b7" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="40" y="150" width="6" height="368" rx="3" fill="#6ee7b7"/>
+  <text class="t" x="74" y="192" font-size="22" font-weight="800" fill="#6ee7b7">WHAT THE MIXER CHANGES</text>
+
+  <circle cx="82" cy="242" r="5" fill="#6ee7b7"/>
+  <text class="t" x="100" y="247" font-size="16" font-weight="700" fill="#f8fafc">The direct link</text>
+  <text class="t" x="100" y="269" font-size="14" fill="#cbd5e1">Deposit and payout are no longer one hop apart.</text>
+
+  <circle cx="82" cy="310" r="5" fill="#6ee7b7"/>
+  <text class="t" x="100" y="315" font-size="16" font-weight="700" fill="#f8fafc">Timing and payout shape</text>
+  <text class="t" x="100" y="337" font-size="14" fill="#cbd5e1">Delay window plus several planned payouts in Medium and Extra.</text>
+
+  <circle cx="82" cy="378" r="5" fill="#6ee7b7"/>
+  <text class="t" x="100" y="383" font-size="16" font-weight="700" fill="#f8fafc">The network route</text>
+  <text class="t" x="100" y="405" font-size="14" fill="#cbd5e1">Cross-chain orders add a hop between two different chains.</text>
+
+  <circle cx="82" cy="446" r="5" fill="#6ee7b7"/>
+  <text class="t" x="100" y="451" font-size="16" font-weight="700" fill="#f8fafc">Who can look up the order</text>
+  <text class="t" x="100" y="473" font-size="14" fill="#cbd5e1">Only your private order ID unlocks it.</text>
+
+  <!-- Right panel: stays true -->
+  <rect x="614" y="150" width="546" height="368" rx="18" fill="#0b1226" stroke="#fcd34d" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="614" y="150" width="6" height="368" rx="3" fill="#fcd34d"/>
+  <text class="t" x="648" y="192" font-size="22" font-weight="800" fill="#fcd34d">WHAT STAYS TRUE</text>
+
+  <circle cx="656" cy="234" r="5" fill="#fcd34d"/>
+  <text class="t" x="674" y="239" font-size="16" font-weight="700" fill="#f8fafc">The public ledger</text>
+  <text class="t" x="674" y="260" font-size="14" fill="#cbd5e1">Amounts, addresses and timing stay visible forever.</text>
+
+  <circle cx="656" cy="294" r="5" fill="#fcd34d"/>
+  <text class="t" x="674" y="299" font-size="16" font-weight="700" fill="#f8fafc">The deposit wallet's history</text>
+  <text class="t" x="674" y="320" font-size="14" fill="#cbd5e1">A fresh payout wallet does not rewrite what came before.</text>
+
+  <circle cx="656" cy="354" r="5" fill="#fcd34d"/>
+  <text class="t" x="674" y="359" font-size="16" font-weight="700" fill="#f8fafc">Counterparty rules</text>
+  <text class="t" x="674" y="380" font-size="14" fill="#cbd5e1">Exchanges still run their own KYC and source-of-funds checks.</text>
+
+  <circle cx="656" cy="414" r="5" fill="#fcd34d"/>
+  <text class="t" x="674" y="419" font-size="16" font-weight="700" fill="#f8fafc">The issuer's switch</text>
+  <text class="t" x="674" y="440" font-size="14" fill="#cbd5e1">Tether can freeze or blacklist addresses under its own terms.</text>
+
+  <circle cx="656" cy="474" r="5" fill="#fcd34d"/>
+  <text class="t" x="674" y="479" font-size="16" font-weight="700" fill="#f8fafc">Your own transfer</text>
+  <text class="t" x="674" y="500" font-size="14" fill="#cbd5e1">Wrong network, token, address or amount is on you.</text>
+
+  <!-- Footer -->
+  <text class="t" x="48" y="568" font-size="19" font-weight="700" fill="#f8fafc">Six-point pre-send checklist</text>
+  <text class="t" x="48" y="594" font-size="15" fill="#cbd5e1">Fresh payout wallet  ·  both networks checked  ·  exact amount  ·  private order ID  ·  wait out the window  ·  verify the guarantee</text>
+</svg>

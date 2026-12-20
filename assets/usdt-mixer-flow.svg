@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="title desc">
+  <title id="title">USDT mixing route: deposit wallet, mixer deposit address, delay with split payouts, clean payout wallet</title>
+  <desc id="desc">Four stages from left to right: a deposit wallet sends USDT to the mixer deposit address; the order waits in a delay window with split payouts; the clean payout wallet receives the funds.</desc>
+  <defs>
+    <style>
+      .t { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="500" fill="#020617"/>
+  <rect x="1" y="1" width="1198" height="498" rx="22" fill="none" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="2"/>
+
+  <text class="t" x="56" y="64" font-size="30" font-weight="700" fill="#f8fafc">How a USDT mix moves</text>
+  <text class="t" x="56" y="94" font-size="17" fill="#cbd5e1">One order, four stages: deposit, delay, split payouts, clean payout.</text>
+
+  <!-- Card 1 -->
+  <rect x="40" y="140" width="230" height="290" rx="16" fill="#0b1226" stroke="#cbd5e1" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="40" y="140" width="230" height="5" rx="2.5" fill="#cbd5e1"/>
+  <text class="t" x="62" y="190" font-size="19" font-weight="700" fill="#f8fafc">Deposit wallet</text>
+  <text class="t" x="62" y="220" font-size="15" fill="#cbd5e1">The wallet you send</text>
+  <text class="t" x="62" y="241" font-size="15" fill="#cbd5e1">USDT from.</text>
+  <rect x="62" y="368" width="186" height="36" rx="18" fill="#cbd5e1" fill-opacity="0.12" stroke="#cbd5e1" stroke-opacity="0.4"/>
+  <text class="t" x="155" y="391" font-size="14" font-weight="600" fill="#cbd5e1" text-anchor="middle">you send</text>
+
+  <!-- Arrow 1 -->
+  <line x1="276" y1="285" x2="291" y2="285" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Card 2 -->
+  <rect x="300" y="140" width="230" height="290" rx="16" fill="#0b1226" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="300" y="140" width="230" height="5" rx="2.5" fill="#a78bfa"/>
+  <text class="t" x="322" y="190" font-size="19" font-weight="700" fill="#f8fafc">Mixer deposit address</text>
+  <text class="t" x="322" y="220" font-size="15" fill="#cbd5e1">Exact amount and network</text>
+  <text class="t" x="322" y="241" font-size="15" fill="#cbd5e1">shown on the order page.</text>
+  <text class="t" x="322" y="284" font-size="15" fill="#cbd5e1">Save the order ID — it is the</text>
+  <text class="t" x="322" y="305" font-size="15" fill="#cbd5e1">only key to the order.</text>
+  <rect x="322" y="368" width="186" height="36" rx="18" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.5"/>
+  <text class="t" x="415" y="391" font-size="14" font-weight="600" fill="#d8b4fe" text-anchor="middle">one order → one ID</text>
+
+  <!-- Arrow 2 -->
+  <line x1="536" y1="285" x2="551" y2="285" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Card 3 -->
+  <rect x="560" y="140" width="340" height="290" rx="16" fill="#0b1226" stroke="#c4b5fd" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="560" y="140" width="340" height="5" rx="2.5" fill="#c4b5fd"/>
+  <text class="t" x="582" y="190" font-size="19" font-weight="700" fill="#f8fafc">Delay + split payouts</text>
+
+  <circle cx="590" cy="221" r="6" fill="#c084fc"/>
+  <text class="t" x="608" y="226" font-size="14" fill="#f8fafc"><tspan font-weight="700">Express</tspan> · 1 payout · ~3 min avg</text>
+  <text class="t" x="608" y="244" font-size="13" fill="#cbd5e1">cross-chain only</text>
+
+  <circle cx="590" cy="276" r="6" fill="#6ee7b7"/>
+  <text class="t" x="608" y="281" font-size="14" fill="#f8fafc"><tspan font-weight="700">Low</tspan> · 1 delayed payout · ~10–30 min</text>
+
+  <circle cx="590" cy="318" r="6" fill="#7dd3fc"/>
+  <text class="t" x="608" y="323" font-size="14" fill="#f8fafc"><tspan font-weight="700">Medium</tspan> · 1–4 payouts · ~1–3 h</text>
+
+  <circle cx="590" cy="360" r="6" fill="#fcd34d"/>
+  <text class="t" x="608" y="365" font-size="14" fill="#f8fafc"><tspan font-weight="700">Extra</tspan> · 3–6 payouts · ~6–24 h</text>
+
+  <text class="t" x="582" y="404" font-size="13" fill="#cbd5e1">The exact payout moment in standard modes</text>
+  <text class="t" x="582" y="421" font-size="13" fill="#cbd5e1">is not fixed in advance.</text>
+
+  <!-- Arrow 3 -->
+  <line x1="906" y1="285" x2="921" y2="285" stroke="#a78bfa" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Card 4 -->
+  <rect x="930" y="140" width="230" height="290" rx="16" fill="#0b1226" stroke="#6ee7b7" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="930" y="140" width="230" height="5" rx="2.5" fill="#6ee7b7"/>
+  <text class="t" x="952" y="190" font-size="19" font-weight="700" fill="#f8fafc">Clean payout wallet</text>
+  <text class="t" x="952" y="220" font-size="15" fill="#cbd5e1">A fresh address you</text>
+  <text class="t" x="952" y="241" font-size="15" fill="#cbd5e1">control — not an exchange</text>
+  <text class="t" x="952" y="262" font-size="15" fill="#cbd5e1">deposit address.</text>
+  <rect x="952" y="368" width="186" height="36" rx="18" fill="#6ee7b7" fill-opacity="0.12" stroke="#6ee7b7" stroke-opacity="0.45"/>
+  <text class="t" x="1045" y="391" font-size="14" font-weight="600" fill="#6ee7b7" text-anchor="middle">you receive</text>
+
+  <text class="t" x="40" y="470" font-size="15" fill="#cbd5e1">Cross-chain routes change the chain between deposit and payout. Timing windows are typical, not a fixed schedule.</text>
+</svg>
