@@ -27,9 +27,9 @@ For context on the chains themselves: a Tron transfer draws on [bandwidth and en
 
 ![Diagram of the four USDT Mixer modes (Express, Low, Medium and Extra) with their privacy fees, amount ranges, payout counts and typical payout windows](assets/mixer-modes-timing.svg)
 
-Two boundaries come with this table. The live form can narrow a range depending on the selected route, and every estimate in the form is indicative. The created order records the financial terms that apply to your order.
+Two boundaries come with this table. The live form can narrow a range depending on the selected route, and every estimate in the form before creation is indicative. Once an order is created, the order page shows its recorded financial terms.
 
-Standard-mode fees never change between the estimate and the payout once the order is created.
+Once a standard-mode order is created, its recorded fee terms govern every planned payout.
 
 ## How Express pricing works
 
@@ -108,12 +108,12 @@ Express 20–5,000 USDT, Low 150–10,000 USDT, Medium 250–50,000 USDT, Extra 
 
 Express averages about 3 minutes for completed orders. Low is about 10–30 minutes, Medium about 1–3 hours, Extra about 6–24 hours. In the standard modes the exact payout moment is not fixed in advance.
 
-**Is the figure in the form final?**
+**When do my fee terms become fixed?**
 
-No. Estimates in the form are indicative; the created order records the financial terms that apply to your order.
+Once a standard-mode order is created, its recorded fee terms govern every planned payout.
 
 ---
 
 *USDT Mixer is a live service; the numbers in this guide match its public pages. Trust the current order form and the created order when they differ from any article, including this one.*
 
-*Maintained by the usdtmixer.app team · Last reviewed: 2026-12-20*
+*Maintained by the usdtmixer.app team · Last reviewed: 2026-12-25*
